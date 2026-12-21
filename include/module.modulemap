@@ -1,0 +1,14 @@
+//
+//  module.modulemap
+//  DTRichTextEditor
+//
+//  Created by Maksym Horobets on 21.12.2026.
+//  © 2026 You are launched
+//
+
+module DTRichTextEditor {
+    umbrella "DTRichTextEditor"
+
+    export *
+    module * { export * }
+}
